@@ -1,12 +1,23 @@
-# Nishanth M.
+<div align="center">
+  <img src="assets/Professional%20Headshot%20with%20Tilak.png" alt="Nishanth M." width="160" />
+</div>
 
-**Computer Science Undergraduate · Research Intern, ISRO LEOS · Computer Vision & Optical Metrology**
+<h1 align="center">Nishanth M.</h1>
+
+<p align="center">
+  <strong>Computer Science Undergraduate · Research Intern, ISRO LEOS · Computer Vision & Optical Metrology</strong>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/m-nishanth/">LinkedIn</a> ·
+  <a href="https://github.com/NishanthM-876">GitHub</a>
+</p>
+
+---
 
 B.Tech in Computer Science and Engineering at Presidency University, Bengaluru (2024–2028).
 
 I am interested in applying computational methods to scientific and engineering problems, with a focus on computer vision, image processing, optical metrology and space technology. I enjoy building practical prototypes and learning through research-oriented projects.
-
----
 
 ## Research
 
@@ -38,9 +49,5 @@ Python (foundational) · OpenCV · SQL / MySQL · Git & GitHub · HTML · CSS ·
 **President, Cosmic Crew** — Presidency University's astronomy, space science and technology club. I work with students across disciplines to encourage exploration of astronomy, engineering applications and research.
 
 ---
-
-## Connect
-
-[LinkedIn](https://www.linkedin.com/in/m-nishanth/) · [GitHub](https://github.com/NishanthM-876)
 
 <sub>Building steadily. Learning through research, experimentation and practical projects.</sub>
