@@ -5,7 +5,7 @@
 <h1 align="center">Nishanth M.</h1>
 
 <p align="center">
-  <strong>CSE Undergraduate · Research in Optical Metrology · ISRO LEOS Project Trainee</strong>
+  <strong>CSE Undergraduate · Optical Metrology · Computer Vision · Space Technology</strong>
 </p>
 
 <p align="center">
@@ -16,63 +16,66 @@
 
 ---
 
-## About
+## About Me
 
-I am pursuing a B.Tech in Computer Science and Engineering at Presidency University, Bengaluru (2024–2028). My interests lie in applying computational methods to scientific and engineering problems, particularly computer vision, image processing, optical metrology and space technology.
+I am a Computer Science and Engineering undergraduate at **Presidency University, Bengaluru** (2024–2028), interested in applying computing to scientific and engineering problems.
 
-I enjoy learning by building practical prototypes, experimenting with hardware and software, and exploring research-oriented problems.
+My experience includes research-oriented work in optical metrology at **ISRO–LEOS**, along with hands-on exploration of computer vision, image processing and practical software prototypes. I enjoy learning through experimentation, building useful tools and understanding how technology can support real-world research.
 
-## Research & experience
+## Research & Experience
 
-**ISRO — Laboratory for Electro-Optics Systems (LEOS)**  
-*Project Trainee · Optics Department · June–August 2026*
+### ISRO — Laboratory for Electro-Optics Systems (LEOS)
+**Project Trainee · Optics Department** | June–August 2026
 
 Worked on a low-cost laser-triangulation-based optical metrology project, exploring non-contact measurement and object inspection.
 
-**23rd National Space Science Symposium (NSSS 2026)**  
-Research poster presenter — *“Space Junk and Its Effects on Re-entry into the Earth”*.
+### 23rd National Space Science Symposium (NSSS 2026)
+**Research Poster Presenter**
 
-## Areas of interest
+Presented the poster *“Space Junk and Its Effects on Re-entry into the Earth”*, examining the environmental implications of space-debris re-entry.
+
+## Areas of Interest
 
 - Computer vision and image processing
 - Optical metrology and scientific instrumentation
 - Scientific and engineering computing
-- Space technology and space-environment research
+- Space technology and the space environment
 
-## Technical toolkit
+## Technical Toolkit
 
 | Area | Technologies |
 | --- | --- |
 | Programming | Python, Embedded C |
-| Computer vision | OpenCV |
-| Data & databases | SQL, MySQL, NumPy, Pandas |
-| Web fundamentals | HTML, CSS, JavaScript |
-| Tools | Git, GitHub, Arduino |
+| Computer Vision | OpenCV |
+| Data & Databases | SQL, MySQL, NumPy, Pandas |
+| Web Fundamentals | HTML, CSS, JavaScript |
+| Tools & Platforms | Git, GitHub, Arduino |
 
-*Skills are presented according to my current hands-on experience and learning.*
+<sub>Technologies listed reflect my current hands-on experience and ongoing learning.</sub>
 
-## Featured projects
+## Selected Projects
 
-**[TaskWeave](https://github.com/NishanthM-876/TaskWeave)**  
+### [TaskWeave](https://github.com/NishanthM-876/TaskWeave)
 A visual prototype for designing and exploring multi-agent workflows.
 
-**[AttendIQ](https://github.com/NishanthM-876/AttendIQ)**  
-An attendance calculator designed to help track the 75% attendance requirement.
+### [AttendIQ](https://github.com/NishanthM-876/AttendIQ)
+An attendance calculator that helps students monitor attendance against the 75% requirement.
 
-**[Northstar — Library Management](https://github.com/NishanthM-876/pres_library)**  
-A university library management prototype with student and librarian workflows.
+### [Northstar — Library Management](https://github.com/NishanthM-876/pres_library)
+A university library management prototype featuring student and librarian workflows.
 
-## Leadership & community
+## Leadership & Community
 
-**President — Cosmic Crew, Presidency University**
+### President — Cosmic Crew
+**Presidency University**
 
-Leading a student club focused on astronomy, space science and technology. I work with students to encourage exploration through technical activities, events and collaborative learning.
+Leading a student community focused on astronomy, space science and technology. Supporting technical activities, events and collaborative learning.
 
-## Current focus
+## Current Focus
 
-- Strengthening practical skills in Python and computer vision
-- Exploring image-processing applications in scientific measurement
-- Building and documenting useful, functional projects
+- Strengthening Python and computer-vision fundamentals
+- Exploring image processing for scientific measurement
+- Building and documenting practical projects
 - Learning more about space technology and research
 
 ---
