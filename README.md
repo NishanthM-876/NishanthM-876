@@ -7,6 +7,8 @@
   <a href="https://github.com/NishanthM-876"><img src="https://img.shields.io/badge/GitHub-Follow-34445c?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 </div>
 
+<img align="right" width="110" height="1000" src="assets/rocket-ascent.svg" alt="Animated rocket ascending from the bottom toward the top of the profile" />
+
 <br/>
 
 <div align="center">
