@@ -7,10 +7,6 @@
   <a href="https://github.com/NishanthM-876"><img src="https://img.shields.io/badge/GitHub-Follow-34445c?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 </div>
 
-<img align="right" width="110" height="1000" src="assets/rocket-ascent.svg" alt="Animated rocket ascending from the bottom toward the top of the profile" />
-
-<br/>
-
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=B7C7DD&center=true&vCenter=true&width=720&lines=Exploring+how+computing+meets+science.;Building+with+curiosity%2C+precision+and+purpose.;Optics+%7C+Vision+%7C+Space+Technology" alt="Animated introduction"/>
 </div>
@@ -92,6 +88,10 @@ My experience includes research-oriented work in optical metrology at **ISRO–L
 **President · Cosmic Crew** — Presidency University
 
 Leading a student community focused on astronomy, space science and technology; supporting technical activities, events and collaborative learning.
+
+<div align="center">
+  <img src="assets/rocket-ascent.svg" width="38" height="300" alt="A small animated rocket ascending through a star trail" />
+</div>
 
 ## ◈ Currently Exploring
 
