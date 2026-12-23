@@ -1,91 +1,90 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="380" viewBox="0 0 1280 380" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-labelledby="title desc">
 <title id="title">Nishanth M — Space, optics and computing</title>
-<desc id="desc">A dark cosmic scene with a glowing black hole, orbiting rocket and a fine optical laser beam, alongside Nishanth's name and research interests.</desc>
+<desc id="desc">A cinematic illustrated space scene with a large black hole, glowing accretion ring, animated spacecraft, orbital paths and an optical laser motif.</desc>
 <defs>
-  <linearGradient id="space" x1="0" y1="0" x2="1" y2="1">
-    <stop stop-color="#10131b"/><stop offset=".55" stop-color="#171c28"/><stop offset="1" stop-color="#242638"/>
-  </linearGradient>
-  <radialGradient id="nebula">
-    <stop stop-color="#8c7150" stop-opacity=".23"/><stop offset=".55" stop-color="#6e6171" stop-opacity=".10"/><stop offset="1" stop-color="#171c28" stop-opacity="0"/>
-  </radialGradient>
-  <linearGradient id="gold" x1="0" x2="1">
-    <stop stop-color="#a77e4b" stop-opacity="0"/><stop offset=".5" stop-color="#e5c18b"/><stop offset="1" stop-color="#a77e4b" stop-opacity="0"/>
-  </linearGradient>
-  <linearGradient id="disk" x1="0" y1="0" x2="1" y2="1">
-    <stop stop-color="#f0d6a3"/><stop offset=".35" stop-color="#c58d58"/><stop offset=".72" stop-color="#8a6570"/><stop offset="1" stop-color="#3b465c"/>
-  </linearGradient>
-  <radialGradient id="hole">
-    <stop offset=".58" stop-color="#05070c"/><stop offset=".72" stop-color="#070a11"/><stop offset=".82" stop-color="#151927"/><stop offset="1" stop-color="#05070c"/>
-  </radialGradient>
-  <filter id="softGlow" x="-100%" y="-100%" width="300%" height="300%">
-    <feGaussianBlur stdDeviation="8"/>
-  </filter>
-  <filter id="smallGlow" x="-100%" y="-100%" width="300%" height="300%">
-    <feGaussianBlur stdDeviation="2.5"/>
-  </filter>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#090D18"/><stop offset=".52" stop-color="#141B2B"/><stop offset="1" stop-color="#242538"/></linearGradient>
+  <radialGradient id="cloud"><stop stop-color="#A56F55" stop-opacity=".34"/><stop offset=".42" stop-color="#6C6178" stop-opacity=".2"/><stop offset="1" stop-color="#101522" stop-opacity="0"/></radialGradient>
+  <linearGradient id="gold" x1="0" x2="1"><stop stop-color="#8D6445" stop-opacity="0"/><stop offset=".42" stop-color="#E8C58E"/><stop offset=".7" stop-color="#F4D8A7"/><stop offset="1" stop-color="#A8764C" stop-opacity="0"/></linearGradient>
+  <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFF0C9"/><stop offset=".24" stop-color="#E4AE70"/><stop offset=".55" stop-color="#A66C62"/><stop offset=".82" stop-color="#6F7D9D"/><stop offset="1" stop-color="#E7C18B"/></linearGradient>
+  <radialGradient id="void"><stop offset=".58" stop-color="#02040A"/><stop offset=".72" stop-color="#050812"/><stop offset=".84" stop-color="#111727"/><stop offset="1" stop-color="#050812"/></radialGradient>
+  <linearGradient id="ship" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFF4DC"/><stop offset=".5" stop-color="#C9B9A3"/><stop offset="1" stop-color="#8F7865"/></linearGradient>
+  <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="12"/></filter>
+  <filter id="shine" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="3"/></filter>
+  <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#B9C6D9" stroke-opacity=".055" stroke-width="1"/></pattern>
 </defs>
 
-<rect width="1280" height="380" rx="22" fill="url(#space)"/>
-<circle cx="1000" cy="190" r="310" fill="url(#nebula)"/>
+<rect width="1280" height="420" rx="24" fill="url(#bg)"/>
+<rect width="1280" height="420" rx="24" fill="url(#grid)"/>
+<ellipse cx="970" cy="212" rx="420" ry="300" fill="url(#cloud)"/>
+<ellipse cx="1110" cy="110" rx="240" ry="170" fill="url(#cloud)" opacity=".55"/>
 
-<!-- Fine star field -->
-<g fill="#eee6d7">
-  <circle cx="690" cy="55" r="1.5" opacity=".65"/><circle cx="760" cy="302" r="1.2" opacity=".5"/>
-  <circle cx="852" cy="70" r="1.1" opacity=".6"/><circle cx="1165" cy="55" r="1.4" opacity=".7"/>
-  <circle cx="1200" cy="295" r="1.2" opacity=".55"/><circle cx="1090" cy="330" r="1.6" opacity=".5"/>
-  <circle cx="930" cy="42" r="1" opacity=".55"/><circle cx="720" cy="235" r="1" opacity=".45"/>
-  <circle cx="1240" cy="160" r="1.3" opacity=".65"/><circle cx="830" cy="335" r="1" opacity=".55"/>
+<!-- distant stars -->
+<g fill="#F5EBDD">
+ <circle cx="600" cy="54" r="1.3" opacity=".6"/><circle cx="688" cy="342" r="1.2" opacity=".45"/><circle cx="782" cy="66" r="1.5" opacity=".7"/>
+ <circle cx="845" cy="360" r="1.1" opacity=".55"/><circle cx="1170" cy="45" r="1.4" opacity=".7"/><circle cx="1225" cy="302" r="1.2" opacity=".6"/>
+ <circle cx="1060" cy="365" r="1.6" opacity=".55"/><circle cx="720" cy="172" r="1" opacity=".6"/><circle cx="930" cy="30" r="1" opacity=".5"/>
+ <circle cx="1250" cy="180" r="1.5" opacity=".65"/><circle cx="760" cy="280" r="1" opacity=".5"/><circle cx="1140" cy="380" r="1" opacity=".5"/>
 </g>
-<g fill="#e6c28d">
-  <circle cx="700" cy="118" r="2"><animate attributeName="opacity" values=".25;.9;.25" dur="3.8s" repeatCount="indefinite"/></circle>
-  <circle cx="1140" cy="105" r="1.8"><animate attributeName="opacity" values=".9;.25;.9" dur="4.6s" repeatCount="indefinite"/></circle>
-  <circle cx="905" cy="310" r="1.5"><animate attributeName="opacity" values=".3;.8;.3" dur="3.2s" repeatCount="indefinite"/></circle>
-</g>
-
-<!-- Orbital paths -->
-<g fill="none" stroke="#c8b9a2" stroke-opacity=".19">
-  <ellipse cx="1010" cy="190" rx="230" ry="92" transform="rotate(-24 1010 190)" stroke-dasharray="3 9"/>
-  <ellipse cx="1010" cy="190" rx="270" ry="125" transform="rotate(17 1010 190)" stroke-dasharray="2 12"/>
-  <circle cx="1010" cy="190" r="150" stroke-opacity=".10"/>
+<g fill="#E7C28E">
+ <circle cx="670" cy="112" r="2"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/></circle>
+ <circle cx="1195" cy="110" r="2"><animate attributeName="opacity" values="1;.25;1" dur="4s" repeatCount="indefinite"/></circle>
+ <circle cx="870" cy="310" r="1.8"><animate attributeName="opacity" values=".2;.9;.2" dur="3.7s" repeatCount="indefinite"/></circle>
 </g>
 
-<!-- Black hole and animated accretion disk -->
-<ellipse cx="1010" cy="190" rx="145" ry="48" fill="none" stroke="#d9a96f" stroke-width="16" opacity=".22" filter="url(#softGlow)"/>
-<g transform="rotate(-18 1010 190)">
-  <ellipse cx="1010" cy="190" rx="146" ry="43" fill="none" stroke="url(#disk)" stroke-width="9" opacity=".95"/>
-  <ellipse cx="1010" cy="190" rx="125" ry="34" fill="none" stroke="#f1d6a4" stroke-width="2" opacity=".8"/>
-  <ellipse cx="1010" cy="190" rx="146" ry="43" fill="none" stroke="#e6c18b" stroke-width="2" stroke-dasharray="24 24" opacity=".8">
-    <animateTransform attributeName="transform" type="rotate" from="0 1010 190" to="360 1010 190" dur="34s" repeatCount="indefinite"/>
-  </ellipse>
+<!-- orbital architecture -->
+<g fill="none" stroke="#C9B99F" stroke-opacity=".22">
+ <ellipse cx="1035" cy="208" rx="260" ry="105" transform="rotate(-22 1035 208)" stroke-dasharray="3 10"/>
+ <ellipse cx="1035" cy="208" rx="310" ry="145" transform="rotate(20 1035 208)" stroke-dasharray="2 12"/>
+ <ellipse cx="1035" cy="208" rx="190" ry="190" stroke-opacity=".08"/>
 </g>
-<circle cx="1010" cy="190" r="53" fill="url(#hole)"/>
-<circle cx="1010" cy="190" r="58" fill="none" stroke="#d6b27f" stroke-opacity=".22" stroke-width="1.5"/>
 
-<!-- Optical laser line crossing the scene -->
-<path d="M735 190H1240" stroke="#e5c18b" stroke-width="2" opacity=".18" filter="url(#smallGlow)"/>
-<path d="M735 190H1240" stroke="url(#gold)" stroke-width="2.2">
-  <animate attributeName="opacity" values=".25;1;.25" dur="3.4s" repeatCount="indefinite"/>
+<!-- black hole -->
+<ellipse cx="1035" cy="208" rx="177" ry="58" fill="none" stroke="#D89D69" stroke-width="22" opacity=".24" filter="url(#glow)"/>
+<g transform="rotate(-17 1035 208)">
+ <ellipse cx="1035" cy="208" rx="177" ry="56" fill="none" stroke="url(#ring)" stroke-width="13" opacity=".95"/>
+ <ellipse cx="1035" cy="208" rx="150" ry="44" fill="none" stroke="#FFE5B6" stroke-width="2.5" opacity=".78"/>
+ <ellipse cx="1035" cy="208" rx="177" ry="56" fill="none" stroke="#F2C68F" stroke-width="3" stroke-dasharray="34 28">
+  <animateTransform attributeName="transform" type="rotate" from="0 1035 208" to="360 1035 208" dur="30s" repeatCount="indefinite"/>
+ </ellipse>
+</g>
+<circle cx="1035" cy="208" r="69" fill="url(#void)"/>
+<circle cx="1035" cy="208" r="75" fill="none" stroke="#E7C18B" stroke-opacity=".22" stroke-width="2"/>
+<path d="M920 208H1150" stroke="#E5C18B" stroke-width="1.5" opacity=".13" filter="url(#shine)"/>
+
+<!-- laser measurement beam -->
+<path d="M690 208H1250" stroke="#E5C18B" stroke-width="8" opacity=".12" filter="url(#glow)"/>
+<path d="M690 208H1250" stroke="url(#gold)" stroke-width="2.5">
+ <animate attributeName="opacity" values=".15;1;.15" dur="2.8s" repeatCount="indefinite"/>
 </path>
-<path d="M785 174L1010 190L785 206" fill="none" stroke="#d8c7aa" stroke-opacity=".28" stroke-width="1.3"/>
+<path d="M748 182L1035 208L748 234" fill="none" stroke="#E9D8BD" stroke-opacity=".24" stroke-width="1.5"/>
 
-<!-- Small rocket following an orbital path -->
+<!-- rocket with animated flight path -->
 <g>
-  <g transform="translate(0 0)">
-    <path d="M0 -13 C8 -8 10 2 0 15 C-10 2 -8 -8 0 -13Z" fill="#e8dfd0" stroke="#b99463" stroke-width="1"/>
-    <circle cy="-3" r="3.2" fill="#30394a" stroke="#e4c38f" stroke-width="1"/>
-    <path d="M-6 5L-12 12L-4 10M6 5L12 12L4 10" fill="#b88a58"/>
-    <path d="M-3 14L0 24L3 14" fill="#d7a96b" opacity=".9">
-      <animate attributeName="opacity" values=".35;1;.35" dur=".65s" repeatCount="indefinite"/>
-    </path>
-  </g>
-  <animateMotion dur="19s" repeatCount="indefinite" rotate="auto" path="M 810,86 C 910,18 1110,40 1170,150 C 1220,260 1050,330 900,278 C 790,238 760,145 810,86"/>
+ <g>
+  <path d="M0 -22 C13 -13 16 4 0 24 C-16 4 -13 -13 0 -22Z" fill="url(#ship)" stroke="#E8C18B" stroke-width="1.3"/>
+  <path d="M0 -14L0 12" stroke="#8E7966" stroke-width="1" opacity=".65"/>
+  <circle cy="-5" r="5" fill="#1C2A3C" stroke="#EBD2A8" stroke-width="1.5"/>
+  <path d="M-9 6L-18 17L-5 14M9 6L18 17L5 14" fill="#B88B61" stroke="#E4C18E" stroke-width="1"/>
+  <path d="M-4 23L0 42L4 23Z" fill="#E8B56F">
+   <animate attributeName="opacity" values=".25;1;.25" dur=".45s" repeatCount="indefinite"/>
+  </path>
+  <path d="M-2 24L0 34L2 24Z" fill="#FFF0C7"/>
+ </g>
+ <animateMotion dur="16s" repeatCount="indefinite" rotate="auto" path="M 760,92 C 880,8 1080,28 1178,132 C 1260,220 1150,338 1000,350 C 845,360 740,260 760,92"/>
 </g>
 
-<!-- Text block -->
-<text x="76" y="112" fill="#f3eee5" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700" letter-spacing="2">NISHANTH M.</text>
-<text x="80" y="157" fill="#d3c9bb" font-family="Arial, Helvetica, sans-serif" font-size="19" letter-spacing="2.5">COMPUTER SCIENCE &amp; ENGINEERING</text>
-<path d="M80 184H505" stroke="#c79b65" stroke-width="2.5" opacity=".9"/>
-<text x="80" y="226" fill="#e1d5c4" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="1.7">OPTICAL METROLOGY  ·  COMPUTER VISION</text>
-<text x="80" y="257" fill="#e1d5c4" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="1.7">SPACE SCIENCE  ·  SCIENTIFIC COMPUTING</text>
-<text x="80" y="316" fill="#d7b887" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="2.6">CURIOUS ABOUT THE UNIVERSE. DRIVEN TO EXPLORE.</text>
+<!-- small measurement reticle -->
+<g transform="translate(800 300)" fill="none" stroke="#D7B787" stroke-opacity=".5">
+ <circle r="23" stroke-dasharray="3 5"/><circle r="9"/><path d="M-34 0H-14M14 0H34M0 -34V-14M0 14V34"/>
+</g>
+
+<!-- typography -->
+<text x="74" y="116" fill="#F5F0E8" font-family="Arial, Helvetica, sans-serif" font-size="53" font-weight="700" letter-spacing="2.5">NISHANTH M.</text>
+<text x="79" y="158" fill="#D8CCBC" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="3.2">COMPUTER SCIENCE &amp; ENGINEERING</text>
+<path d="M80 184H500" stroke="#C99B65" stroke-width="3"/>
+<path d="M80 193H330" stroke="#E6C18B" stroke-width="1" opacity=".35"/>
+<text x="80" y="238" fill="#E7DCCB" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="1.7">OPTICAL METROLOGY  /  COMPUTER VISION</text>
+<text x="80" y="270" fill="#E7DCCB" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="1.7">SPACE SCIENCE  /  SCIENTIFIC COMPUTING</text>
+<text x="80" y="338" fill="#D9B987" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="3">CURIOUS ABOUT THE UNIVERSE. BUILT TO EXPLORE.</text>
+<text x="80" y="370" fill="#9EA8B8" font-family="Arial, Helvetica, sans-serif" font-size="10" letter-spacing="2.4">RESEARCH  ·  EXPERIMENTATION  ·  DISCOVERY</text>
 </svg>
