@@ -12,9 +12,9 @@
 </div>
 
 <div align="center">
-  <br/><br/>
+  <br/>
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=900&color=C5D2E2&center=true&vCenter=true&width=820&lines=Computing+that+helps+measure+the+physical+world.;Exploring+the+intersection+of+optics%2C+vision+and+space.;Researching.+Experimenting.+Building." alt="Computing that helps measure the physical world"/>
-  <br/><br/>
+  <br/>
 </div>
 
 ---
