@@ -5,6 +5,7 @@
   <a href="https://www.researchgate.net/profile/Nishanth-m-2"><img src="https://img.shields.io/badge/ResearchGate-Profile-34445c?style=for-the-badge&logo=researchgate&logoColor=white" alt="ResearchGate"/></a>
   <a href="mailto:nishanthm078@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-34445c?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://github.com/NishanthM-876"><img src="https://img.shields.io/badge/GitHub-Follow-34445c?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://example.com/your-portfolio"><img src="https://img.shields.io/badge/Portfolio-Coming%20Soon-8a6f55?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio — Coming Soon"/></a>
 </div>
 
 <div align="center">
