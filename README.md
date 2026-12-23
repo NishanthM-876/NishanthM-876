@@ -1,16 +1,13 @@
 <div align="center">
-  <img src="assets/Professional%20Headshot%20with%20Tilak.png" alt="Nishanth M." width="148" />
+  <img src="assets/research-banner.svg" alt="Research, engineering and computing — optical metrology, computer vision and space technology" width="100%" />
   <h1>Nishanth M.</h1>
-  <p><strong>Computer Science Undergraduate</strong></p>
+  <p><strong>Computer Science & Engineering Undergraduate</strong></p>
   <p>Optical Metrology&nbsp; · &nbsp;Computer Vision&nbsp; · &nbsp;Space Technology</p>
   <p>
-    <a href="https://www.linkedin.com/in/m-nishanth/"><img src="https://img.shields.io/badge/LinkedIn-Connect-2B2B2B?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-    &nbsp;
-    <a href="https://www.researchgate.net/profile/Nishanth-m-2"><img src="https://img.shields.io/badge/ResearchGate-Profile-2B2B2B?style=for-the-badge&logo=researchgate&logoColor=white" alt="ResearchGate" /></a>
-    &nbsp;
-    <a href="mailto:nishanthm078@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-2B2B2B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-    &nbsp;
-    <a href="https://github.com/NishanthM-876"><img src="https://img.shields.io/badge/GitHub-Profile-2B2B2B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+    <a href="https://www.linkedin.com/in/m-nishanth/"><img src="https://img.shields.io/badge/LinkedIn-Connect-303938?style=for-the-badge&logo=linkedin&logoColor=DCE7E2" alt="LinkedIn" /></a>
+    <a href="https://www.researchgate.net/profile/Nishanth-m-2"><img src="https://img.shields.io/badge/ResearchGate-Profile-303938?style=for-the-badge&logo=researchgate&logoColor=DCE7E2" alt="ResearchGate" /></a>
+    <a href="mailto:nishanthm078@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-303938?style=for-the-badge&logo=gmail&logoColor=DCE7E2" alt="Email" /></a>
+    <a href="https://github.com/NishanthM-876"><img src="https://img.shields.io/badge/GitHub-Profile-303938?style=for-the-badge&logo=github&logoColor=DCE7E2" alt="GitHub" /></a>
   </p>
 </div>
 
@@ -26,15 +23,20 @@ My experience includes research-oriented work in optical metrology at **ISRO–L
 
 ## Research & Experience
 
-**ISRO — Laboratory for Electro-Optics Systems (LEOS)**  
-*Project Trainee · Optics Department* | June–August 2026
-
-Worked on a low-cost laser-triangulation-based optical metrology project, exploring non-contact measurement and object inspection.
-
-**23rd National Space Science Symposium (NSSS 2026)**  
-*Research Poster Presenter*
-
-Presented the poster *“Space Junk and Its Effects on Re-entry into the Earth”*, examining the environmental implications of space-debris re-entry.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>ISRO — Laboratory for Electro-Optics Systems (LEOS)</strong><br/>
+      <sub>PROJECT TRAINEE · OPTICS DEPARTMENT · JUN–AUG 2026</sub>
+      <p>Worked on a low-cost laser-triangulation-based optical metrology project, exploring non-contact measurement and object inspection.</p>
+    </td>
+    <td width="50%" valign="top">
+      <strong>23rd National Space Science Symposium</strong><br/>
+      <sub>NSSS 2026 · RESEARCH POSTER PRESENTER</sub>
+      <p>Presented <em>“Space Junk and Its Effects on Re-entry into the Earth”</em>, examining the environmental implications of space-debris re-entry.</p>
+    </td>
+  </tr>
+</table>
 
 ## Areas of Interest
 
@@ -56,11 +58,25 @@ Presented the poster *“Space Junk and Its Effects on Re-entry into the Earth�
 
 ## Selected Work
 
-| Project | Overview |
-| --- | --- |
-| [**TaskWeave**](https://github.com/NishanthM-876/TaskWeave) | A visual prototype for designing and exploring multi-agent workflows. |
-| [**AttendIQ**](https://github.com/NishanthM-876/AttendIQ) | An attendance calculator that helps students monitor attendance against the 75% requirement. |
-| [**Northstar — Library Management**](https://github.com/NishanthM-876/pres_library) | A university library management prototype featuring student and librarian workflows. |
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <strong><a href="https://github.com/NishanthM-876/TaskWeave">TaskWeave ↗</a></strong><br/>
+      <sub>WORKFLOW PROTOTYPE</sub>
+      <p>A visual prototype for designing and exploring multi-agent workflows.</p>
+    </td>
+    <td width="33%" valign="top">
+      <strong><a href="https://github.com/NishanthM-876/AttendIQ">AttendIQ ↗</a></strong><br/>
+      <sub>STUDENT UTILITY</sub>
+      <p>An attendance calculator that helps students monitor attendance against the 75% requirement.</p>
+    </td>
+    <td width="33%" valign="top">
+      <strong><a href="https://github.com/NishanthM-876/pres_library">Northstar ↗</a></strong><br/>
+      <sub>LIBRARY MANAGEMENT</sub>
+      <p>A university library management prototype featuring student and librarian workflows.</p>
+    </td>
+  </tr>
+</table>
 
 ## Leadership
 
