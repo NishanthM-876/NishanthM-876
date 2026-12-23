@@ -6,6 +6,8 @@
   <p>
     <a href="https://www.linkedin.com/in/m-nishanth/">LinkedIn</a>
     &nbsp; / &nbsp;
+    <a href="https://www.researchgate.net/profile/Nishanth-m-2">ResearchGate</a>
+    &nbsp; / &nbsp;
     <a href="mailto:nishanthm078@gmail.com">Email</a>
     &nbsp; / &nbsp;
     <a href="https://github.com/NishanthM-876">GitHub</a>
