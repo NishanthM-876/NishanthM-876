@@ -89,10 +89,6 @@ My experience includes research-oriented work in optical metrology at **ISRO–L
 
 Leading a student community focused on astronomy, space science and technology; supporting technical activities, events and collaborative learning.
 
-<div align="center">
-  <img src="assets/rocket-ascent.svg" width="38" height="300" alt="A small animated rocket ascending through a star trail" />
-</div>
-
 ## ◈ Currently Exploring
 
 - Computer vision and image processing for scientific measurement
