@@ -1,33 +1,35 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
 <title id="title">Nishanth M — Research and Technology</title>
-<desc id="desc">A rich midnight-blue scientific illustration featuring an optical lens, laser beam, orbital paths, stars and cool steel-blue and muted copper highlights.</desc>
+<desc id="desc">A refined midnight-blue scientific banner with an optical lens, laser beam, orbital geometry and muted copper accents.</desc>
 <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101820"/><stop offset=".55" stop-color="#1b2638"/><stop offset="1" stop-color="#25334a"/></linearGradient>
- <radialGradient id="glow"><stop stop-color="#7894b8" stop-opacity=".28"/><stop offset="1" stop-color="#7894b8" stop-opacity="0"/></radialGradient>
- <linearGradient id="beam" x1="0" x2="1"><stop stop-color="#d7a96b" stop-opacity="0"/><stop offset=".55" stop-color="#e7c18a"/><stop offset="1" stop-color="#d7a96b" stop-opacity="0"/></linearGradient>
- <linearGradient id="lens" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c1d0e2" stop-opacity=".85"/><stop offset=".5" stop-color="#536985" stop-opacity=".18"/><stop offset="1" stop-color="#d7a96b" stop-opacity=".75"/></linearGradient>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0c141d"/><stop offset=".56" stop-color="#172437"/><stop offset="1" stop-color="#26364c"/></linearGradient>
+  <radialGradient id="halo"><stop stop-color="#7898bd" stop-opacity=".3"/><stop offset="1" stop-color="#7898bd" stop-opacity="0"/></radialGradient>
+  <linearGradient id="copper" x1="0" x2="1"><stop stop-color="#b98a58" stop-opacity="0"/><stop offset=".45" stop-color="#e1b77e"/><stop offset="1" stop-color="#b98a58" stop-opacity="0"/></linearGradient>
+  <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d9e4f1" stop-opacity=".88"/><stop offset=".48" stop-color="#7188a6" stop-opacity=".16"/><stop offset="1" stop-color="#d9b27c" stop-opacity=".72"/></linearGradient>
+  <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#a9bdd4" stroke-opacity=".055" stroke-width="1"/></pattern>
 </defs>
 <rect width="1280" height="360" rx="22" fill="url(#bg)"/>
-<circle cx="1030" cy="174" r="235" fill="url(#glow)"/>
-<g fill="none" stroke="#9aaec8" stroke-opacity=".16">
- <path d="M0 282H1280M0 306H1280M0 330H1280"/>
- <path d="M720 0V360M760 0V360M800 0V360M840 0V360M880 0V360M920 0V360M960 0V360M1000 0V360M1040 0V360M1080 0V360M1120 0V360M1160 0V360"/>
- <circle cx="1030" cy="174" r="145"/><circle cx="1030" cy="174" r="185" stroke-dasharray="3 10"/>
- <ellipse cx="1030" cy="174" rx="205" ry="72" transform="rotate(-28 1030 174)"/>
+<rect width="1280" height="360" rx="22" fill="url(#grid)"/>
+<circle cx="1015" cy="174" r="250" fill="url(#halo)"/>
+<g fill="none" stroke="#a9bdd4" stroke-opacity=".19">
+  <circle cx="1015" cy="174" r="122"/><circle cx="1015" cy="174" r="165" stroke-dasharray="2 9"/>
+  <circle cx="1015" cy="174" r="207" stroke-dasharray="1 12"/>
+  <ellipse cx="1015" cy="174" rx="225" ry="78" transform="rotate(-31 1015 174)"/>
+  <path d="M720 286H1280M720 310H1280M720 334H1280"/>
 </g>
-<g fill="none" stroke="#b8c8dc" stroke-width="2" opacity=".72">
- <path d="M795 64L1032 174L795 284" />
- <path d="M836 96L1010 174L836 252" opacity=".48"/>
- <path d="M790 174H1190" stroke="url(#beam)" stroke-width="4"/>
- <path d="M1032 116C1000 143 1000 205 1032 232C1064 205 1064 143 1032 116Z" fill="url(#lens)" stroke="#c6d5e7"/>
- <path d="M1032 116V232M1000 174H1064" opacity=".55"/>
+<g fill="none" stroke="#c2d1e2" stroke-width="1.8" opacity=".72">
+  <path d="M790 65L1015 174L790 283M832 94L992 174L832 254" opacity=".55"/>
+  <path d="M752 174H1192" stroke="url(#copper)" stroke-width="4"/>
+  <path d="M1015 106C977 139 977 209 1015 242C1053 209 1053 139 1015 106Z" fill="url(#glass)" stroke="#d4dfec" stroke-width="2"/>
+  <path d="M1015 106V242M977 174H1053" opacity=".55"/>
+  <path d="M1015 84V264M925 174H1105" stroke="#d9e3ef" stroke-opacity=".22" stroke-dasharray="3 8"/>
 </g>
-<g fill="#e6c18b"><circle cx="1032" cy="174" r="5"/><circle cx="1178" cy="91" r="2.5"/><circle cx="895" cy="48" r="2"/></g>
-<g fill="#d7e2df" opacity=".7"><circle cx="742" cy="75" r="2"/><circle cx="875" cy="310" r="2"/><circle cx="1190" cy="270" r="1.5"/><circle cx="1102" cy="42" r="1.5"/><circle cx="690" cy="220" r="1.5"/></g>
-<text x="76" y="116" fill="#f0f3ef" font-family="Arial, Helvetica, sans-serif" font-size="49" font-weight="700" letter-spacing="2">NISHANTH M.</text>
-<text x="80" y="163" fill="#cbd5e2" font-family="Arial, Helvetica, sans-serif" font-size="21" letter-spacing="3">COMPUTER SCIENCE &amp; ENGINEERING</text>
-<path d="M80 194H520" stroke="#d7a96b" stroke-width="3" opacity=".9"/>
-<text x="80" y="238" fill="#b7c7dd" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="2">OPTICAL METROLOGY  ·  COMPUTER VISION</text>
-<text x="80" y="270" fill="#b7c7dd" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="2">SPACE TECHNOLOGY  ·  SCIENTIFIC COMPUTING</text>
-<text x="80" y="322" fill="#d8b982" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="3">ISRO–LEOS RESEARCH INTERN  /  RESEARCH  /  BUILDING</text>
+<g fill="#e2bd88"><circle cx="1015" cy="174" r="5"/><circle cx="1170" cy="91" r="2.5"/><circle cx="890" cy="48" r="2"/></g>
+<g fill="#dce6f0" opacity=".68"><circle cx="744" cy="75" r="2"/><circle cx="875" cy="310" r="2"/><circle cx="1190" cy="270" r="1.5"/><circle cx="1102" cy="42" r="1.5"/><circle cx="690" cy="220" r="1.5"/><circle cx="1215" cy="145" r="1.2"/></g>
+<text x="76" y="116" fill="#f2f4f3" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="700" letter-spacing="2.5">NISHANTH M.</text>
+<text x="80" y="163" fill="#cbd7e5" font-family="Arial, Helvetica, sans-serif" font-size="20" letter-spacing="3.2">COMPUTER SCIENCE &amp; ENGINEERING</text>
+<path d="M80 194H530" stroke="#d9b27c" stroke-width="2.5" opacity=".95"/>
+<text x="80" y="238" fill="#c2d0e0" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="2.2">OPTICAL METROLOGY  ·  COMPUTER VISION</text>
+<text x="80" y="270" fill="#c2d0e0" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing="2.2">SPACE TECHNOLOGY  ·  SCIENTIFIC COMPUTING</text>
+<text x="80" y="322" fill="#dfbd8e" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="3">ISRO–LEOS RESEARCH INTERN  /  RESEARCH  /  BUILDING</text>
 </svg>
