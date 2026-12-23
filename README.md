@@ -5,11 +5,10 @@
   <br/>
   <sub>RESEARCH INTERN, ISRO–LEOS &nbsp;·&nbsp; SPACE & SCIENTIFIC COMPUTING</sub>
   <br/><br/>
-  <a href="https://www.linkedin.com/in/m-nishanth/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://www.researchgate.net/profile/Nishanth-m-2">ResearchGate</a> &nbsp;·&nbsp;
-  <a href="mailto:nishanthm078@gmail.com">Email</a> &nbsp;·&nbsp;
-  <a href="https://github.com/NishanthM-876">GitHub</a> &nbsp;·&nbsp;
-  <a href="https://example.com/your-portfolio">Portfolio (coming soon)</a>
+  <a href="https://www.linkedin.com/in/m-nishanth/"><img src="https://img.shields.io/badge/LINKEDIN-26364A?style=for-the-badge&logo=linkedin&logoColor=E8EEF5" alt="Connect on LinkedIn"/></a>&nbsp;
+  <a href="https://www.researchgate.net/profile/Nishanth-m-2"><img src="https://img.shields.io/badge/RESEARCHGATE-26364A?style=for-the-badge&logo=researchgate&logoColor=E8EEF5" alt="ResearchGate profile"/></a>&nbsp;
+  <a href="mailto:nishanthm078@gmail.com"><img src="https://img.shields.io/badge/EMAIL-26364A?style=for-the-badge&logo=gmail&logoColor=E8EEF5" alt="Send an email"/></a>&nbsp;
+  <a href="https://github.com/NishanthM-876"><img src="https://img.shields.io/badge/GITHUB-26364A?style=for-the-badge&logo=github&logoColor=E8EEF5" alt="GitHub profile"/></a>
 </div>
 
 <div align="center">
@@ -73,18 +72,21 @@ My research experience at **ISRO–LEOS** introduced me to optical metrology and
   <tr>
     <td width="33%" valign="top">
       <sub>01 / WORKFLOW PROTOTYPE</sub>
-      <h3><a href="https://github.com/NishanthM-876/TaskWeave">TaskWeave ↗</a></h3>
+      <h3>TaskWeave</h3>
       <p>A visual prototype for designing and exploring multi-agent workflows.</p>
+      <a href="https://github.com/NishanthM-876/TaskWeave"><img src="https://img.shields.io/badge/VIEW%20PROJECT-34445C?style=for-the-badge&logo=github&logoColor=white" alt="View TaskWeave project"/></a>
     </td>
     <td width="33%" valign="top">
       <sub>02 / STUDENT UTILITY</sub>
-      <h3><a href="https://github.com/NishanthM-876/AttendIQ">AttendIQ ↗</a></h3>
+      <h3>AttendIQ</h3>
       <p>An attendance calculator that helps students track attendance against the 75% requirement.</p>
+      <a href="https://github.com/NishanthM-876/AttendIQ"><img src="https://img.shields.io/badge/VIEW%20PROJECT-34445C?style=for-the-badge&logo=github&logoColor=white" alt="View AttendIQ project"/></a>
     </td>
     <td width="33%" valign="top">
       <sub>03 / WEB APPLICATION</sub>
-      <h3><a href="https://github.com/NishanthM-876/pres_library">Northstar ↗</a></h3>
+      <h3>Northstar</h3>
       <p>A university library-management prototype with student and librarian workflows.</p>
+      <a href="https://github.com/NishanthM-876/pres_library"><img src="https://img.shields.io/badge/VIEW%20PROJECT-34445C?style=for-the-badge&logo=github&logoColor=white" alt="View Northstar project"/></a>
     </td>
   </tr>
 </table>
