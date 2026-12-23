@@ -1,15 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
-<title id="title">Research and engineering banner</title>
-<desc id="desc">A minimal dark scientific banner with optical measurement lines and a restrained teal accent.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
+<title id="title">Nishanth M — Research and Technology</title>
+<desc id="desc">A rich midnight-blue scientific illustration featuring an optical lens, laser beam, orbital paths, stars and subtle teal and amber highlights.</desc>
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#171b1c"/><stop offset="1" stop-color="#252d2d"/></linearGradient>
-  <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#91aaa3" stop-opacity="0"/><stop offset=".52" stop-color="#a8c8be" stop-opacity=".95"/><stop offset="1" stop-color="#91aaa3" stop-opacity="0"/></linearGradient>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101820"/><stop offset=".55" stop-color="#17262d"/><stop offset="1" stop-color="#202d32"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#6da99c" stop-opacity=".28"/><stop offset="1" stop-color="#6da99c" stop-opacity="0"/></radialGradient>
+ <linearGradient id="beam" x1="0" x2="1"><stop stop-color="#d7a96b" stop-opacity="0"/><stop offset=".55" stop-color="#e7c18a"/><stop offset="1" stop-color="#d7a96b" stop-opacity="0"/></linearGradient>
+ <linearGradient id="lens" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a6d2c6" stop-opacity=".85"/><stop offset=".5" stop-color="#416e6a" stop-opacity=".18"/><stop offset="1" stop-color="#d7a96b" stop-opacity=".75"/></linearGradient>
 </defs>
-<rect width="1200" height="260" rx="18" fill="url(#bg)"/>
-<g fill="none" stroke="#9aada7" stroke-opacity=".2"><path d="M0 205H1200M0 225H1200M0 245H1200"/><path d="M820 0V260M900 0V260M980 0V260M1060 0V260M1140 0V260"/></g>
-<g fill="none" stroke="#a8c8be" stroke-width="1.5" opacity=".8"><path d="M720 40L1020 130L720 220"/><path d="M760 70L1000 130L760 190" opacity=".5"/><path d="M720 130H1135" stroke="url(#beam)" stroke-width="3"/><circle cx="1020" cy="130" r="7" fill="#a8c8be" stroke="none"/><path d="M1020 100V160M990 130H1050" opacity=".65"/></g>
-<g fill="#d9e2de" opacity=".65"><circle cx="860" cy="48" r="2"/><circle cx="1110" cy="68" r="1.5"/><circle cx="1090" cy="205" r="2"/><circle cx="790" cy="210" r="1.5"/></g>
-<text x="76" y="104" fill="#eef2ef" font-family="Arial, Helvetica, sans-serif" font-size="38" letter-spacing="5">RESEARCH · ENGINEERING · COMPUTING</text>
-<text x="78" y="151" fill="#a9c3ba" font-family="Arial, Helvetica, sans-serif" font-size="19" letter-spacing="3">OPTICAL METROLOGY  /  COMPUTER VISION  /  SPACE TECHNOLOGY</text>
-<path d="M78 184H550" stroke="#8ea89f" stroke-width="2" opacity=".65"/>
+<rect width="1280" height="360" rx="22" fill="url(#bg)"/>
+<circle cx="1030" cy="174" r="235" fill="url(#glow)"/>
+<g fill="none" stroke="#9bb9b2" stroke-opacity=".16">
+ <path d="M0 282H1280M0 306H1280M0 330H1280"/>
+ <path d="M720 0V360M760 0V360M800 0V360M840 0V360M880 0V360M920 0V360M960 0V360M1000 0V360M1040 0V360M1080 0V360M1120 0V360M1160 0V360"/>
+ <circle cx="1030" cy="174" r="145"/><circle cx="1030" cy="174" r="185" stroke-dasharray="3 10"/>
+ <ellipse cx="1030" cy="174" rx="205" ry="72" transform="rotate(-28 1030 174)"/>
+</g>
+<g fill="none" stroke="#b6d0c8" stroke-width="2" opacity=".72">
+ <path d="M795 64L1032 174L795 284" />
+ <path d="M836 96L1010 174L836 252" opacity=".48"/>
+ <path d="M790 174H1190" stroke="url(#beam)" stroke-width="4"/>
+ <path d="M1032 116C1000 143 1000 205 1032 232C1064 205 1064 143 1032 116Z" fill="url(#lens)" stroke="#b5d4ca"/>
+ <path d="M1032 116V232M1000 174H1064" opacity=".55"/>
+</g>
+<g fill="#e6c18b"><circle cx="1032" cy="174" r="5"/><circle cx="1178" cy="91" r="2.5"/><circle cx="895" cy="48" r="2"/></g>
+<g fill="#d7e2df" opacity=".7"><circle cx="742" cy="75" r="2"/><circle cx="875" cy="310" r="2"/><circle cx="1190" cy="270" r="1.5"/><circle cx="1102" cy="42" r="1.5"/><circle cx="690" cy="220" r="1.5"/></g>
+<text x="76" y="116" fill="#f0f3ef" font-family="Arial, Helvetica, sans-serif" font-size="49" font-weight="700" letter-spacing="2">NISHANTH M.</text>
+<text x="80" y="163" fill="#c8d8d3" font-family="Arial, Helvetica, sans-serif" font-size="21" letter-spacing="3">COMPUTER SCIENCE &amp; ENGINEERING</text>
+<path d="M80 194H520" stroke="#d7a96b" stroke-width="3" opacity=".9"/>
+<text x="80" y="238" fill="#9fc4b9" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="2">OPTICAL METROLOGY  ·  COMPUTER VISION</text>
+<text x="80" y="270" fill="#9fc4b9" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="2">SPACE TECHNOLOGY  ·  SCIENTIFIC COMPUTING</text>
+<text x="80" y="322" fill="#d8b982" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="3">RESEARCH  /  EXPERIMENTATION  /  BUILDING</text>
 </svg>
