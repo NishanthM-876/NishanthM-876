@@ -5,8 +5,9 @@
   <br/>
   <sub>RESEARCH INTERN, ISRO–LEOS &nbsp;·&nbsp; SPACE & SCIENTIFIC COMPUTING</sub>
   <br/>
-  <img src="assets/black-hole-accent.svg" width="150" alt="Minimal black hole illustration with a muted copper and steel-blue accretion ring"/>
-  <br/>
+  <div align="right">
+    <img src="assets/black-hole-accent.svg" width="125" alt="Minimal black hole illustration with a muted copper and steel-blue accretion ring"/>
+  </div>
   <a href="https://www.linkedin.com/in/m-nishanth/"><img src="https://img.shields.io/badge/LINKEDIN-26364A?style=for-the-badge&logo=linkedin&logoColor=E8EEF5" alt="Connect on LinkedIn"/></a>&nbsp;
   <a href="https://www.researchgate.net/profile/Nishanth-m-2"><img src="https://img.shields.io/badge/RESEARCHGATE-26364A?style=for-the-badge&logo=researchgate&logoColor=E8EEF5" alt="ResearchGate profile"/></a>&nbsp;
   <a href="mailto:nishanthm078@gmail.com"><img src="https://img.shields.io/badge/EMAIL-26364A?style=for-the-badge&logo=gmail&logoColor=E8EEF5" alt="Send an email"/></a>&nbsp;
