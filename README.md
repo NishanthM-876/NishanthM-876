@@ -34,8 +34,6 @@ My research experience at **ISRO–LEOS** introduced me to optical metrology and
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/optical-metrology.svg" width="112" alt="Laser triangulation and optical lens illustration"/>
-      <br/>
       <sub>01 &nbsp; / &nbsp; RESEARCH EXPERIENCE</sub>
       <h3>ISRO — LEOS</h3>
       <strong>Research Intern (Project Trainee)</strong><br/>
@@ -43,8 +41,6 @@ My research experience at **ISRO–LEOS** introduced me to optical metrology and
       <p>Contributed to a <strong>Low-Cost Laser Triangulation-Based Optical Metrology System</strong>, exploring non-contact measurement and image-based object inspection.</p>
     </td>
     <td width="50%" valign="top">
-      <img src="assets/space-science.svg" width="112" alt="Orbital paths illustration"/>
-      <br/>
       <sub>02 &nbsp; / &nbsp; RESEARCH PRESENTATION</sub>
       <h3>23rd NSSS 2026</h3>
       <strong>Research Poster Presenter</strong><br/>
@@ -54,24 +50,24 @@ My research experience at **ISRO–LEOS** introduced me to optical metrology and
   </tr>
 </table>
 
-## ◈ AREAS OF INTEREST
+## ◈ RESEARCH INTERESTS
 
 <table>
   <tr>
-    <td align="center" width="33%" valign="top">
-      <img src="assets/visual-computing.svg" width="108" alt="Computing and data illustration"/>
-      <h3>01 · COMPUTING</h3>
-      <sub>Computer vision<br/>Image processing<br/>Data analysis</sub>
+    <td width="33%" valign="top">
+      <sub>01 &nbsp; / &nbsp; COMPUTING</sub>
+      <h3>Computer Vision</h3>
+      <p>Image processing<br/>Scientific computing<br/>Data analysis</p>
     </td>
-    <td align="center" width="33%" valign="top">
-      <img src="assets/optical-metrology.svg" width="108" alt="Optical lens and laser illustration"/>
-      <h3>02 · OPTICS</h3>
-      <sub>Optical metrology<br/>Non-contact measurement<br/>Scientific instrumentation</sub>
+    <td width="33%" valign="top">
+      <sub>02 &nbsp; / &nbsp; OPTICS</sub>
+      <h3>Optical Metrology</h3>
+      <p>Non-contact measurement<br/>Optical systems<br/>Scientific instrumentation</p>
     </td>
-    <td align="center" width="33%" valign="top">
-      <img src="assets/space-science.svg" width="108" alt="Orbital paths illustration"/>
-      <h3>03 · SPACE</h3>
-      <sub>Space technology<br/>Space environment<br/>Atmospheric research</sub>
+    <td width="33%" valign="top">
+      <sub>03 &nbsp; / &nbsp; SPACE</sub>
+      <h3>Space Science</h3>
+      <p>Space technology<br/>Space environment<br/>Atmospheric research</p>
     </td>
   </tr>
 </table>
@@ -81,28 +77,22 @@ My research experience at **ISRO–LEOS** introduced me to optical metrology and
 <table>
   <tr>
     <td width="33%" valign="top">
-      <img src="assets/taskweave-mark.svg" width="112" alt="Connected workflow nodes illustration"/>
-      <br/>
       <sub>01 &nbsp; / &nbsp; WORKFLOW PROTOTYPE</sub>
       <h3>TaskWeave</h3>
       <p>A visual prototype for designing and exploring multi-agent workflows.</p>
-      <sub><a href="https://github.com/NishanthM-876/TaskWeave">Explore repository ↗</a></sub>
+      <a href="https://github.com/NishanthM-876/TaskWeave">View project ↗</a>
     </td>
     <td width="33%" valign="top">
-      <img src="assets/attendiq-mark.svg" width="112" alt="Calendar with attendance check illustration"/>
-      <br/>
       <sub>02 &nbsp; / &nbsp; STUDENT UTILITY</sub>
       <h3>AttendIQ</h3>
       <p>An attendance calculator for tracking attendance against the 75% requirement.</p>
-      <sub><a href="https://github.com/NishanthM-876/AttendIQ">Explore repository ↗</a></sub>
+      <a href="https://github.com/NishanthM-876/AttendIQ">View project ↗</a>
     </td>
     <td width="33%" valign="top">
-      <img src="assets/northstar-mark.svg" width="112" alt="Open book and guiding star illustration"/>
-      <br/>
       <sub>03 &nbsp; / &nbsp; WEB APPLICATION</sub>
       <h3>Northstar</h3>
       <p>A university library-management prototype with student and librarian workflows.</p>
-      <sub><a href="https://github.com/NishanthM-876/pres_library">Explore repository ↗</a></sub>
+      <a href="https://github.com/NishanthM-876/pres_library">View project ↗</a>
     </td>
   </tr>
 </table>
