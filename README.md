@@ -4,7 +4,7 @@
   <strong>COMPUTER SCIENCE UNDERGRADUATE</strong>
   <br/>
   <sub>RESEARCH INTERN, ISRO–LEOS &nbsp;·&nbsp; SPACE & SCIENTIFIC COMPUTING</sub>
-  <br/>
+  <br/><br/>
   <a href="https://www.linkedin.com/in/m-nishanth/"><img src="https://img.shields.io/badge/LINKEDIN-26364A?style=for-the-badge&logo=linkedin&logoColor=E8EEF5" alt="Connect on LinkedIn"/></a>&nbsp;
   <a href="https://www.researchgate.net/profile/Nishanth-m-2"><img src="https://img.shields.io/badge/RESEARCHGATE-26364A?style=for-the-badge&logo=researchgate&logoColor=E8EEF5" alt="ResearchGate profile"/></a>&nbsp;
   <a href="mailto:nishanthm078@gmail.com"><img src="https://img.shields.io/badge/EMAIL-26364A?style=for-the-badge&logo=gmail&logoColor=E8EEF5" alt="Send an email"/></a>&nbsp;
@@ -12,8 +12,9 @@
 </div>
 
 <div align="center">
-  <br/>
+  <br/><br/>
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=900&color=C5D2E2&center=true&vCenter=true&width=820&lines=Computing+that+helps+measure+the+physical+world.;Exploring+the+intersection+of+optics%2C+vision+and+space.;Researching.+Experimenting.+Building." alt="Computing that helps measure the physical world"/>
+  <br/><br/>
 </div>
 
 ---
