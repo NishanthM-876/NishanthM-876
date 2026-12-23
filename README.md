@@ -73,36 +73,61 @@ My research experience at **ISRO–LEOS** introduced me to optical metrology and
 
 <table>
   <tr>
-    <td width="33%" valign="top">
-      <sub>01 / WORKFLOW PROTOTYPE</sub>
+    <td width="28%" valign="top">
+      <sub>01 · WORKFLOW PROTOTYPE</sub>
       <h3>TaskWeave</h3>
-      <p>A visual prototype for designing and exploring multi-agent workflows.</p>
-      <a href="https://github.com/NishanthM-876/TaskWeave"><img src="https://img.shields.io/badge/VIEW%20PROJECT-34445C?style=for-the-badge&logo=github&logoColor=white" alt="View TaskWeave project"/></a>
     </td>
-    <td width="33%" valign="top">
-      <sub>02 / STUDENT UTILITY</sub>
+    <td valign="top">
+      A visual prototype for designing and exploring multi-agent workflows.
+      <br/><sub><a href="https://github.com/NishanthM-876/TaskWeave">Explore repository ↗</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="28%" valign="top">
+      <sub>02 · STUDENT UTILITY</sub>
       <h3>AttendIQ</h3>
-      <p>An attendance calculator that helps students track attendance against the 75% requirement.</p>
-      <a href="https://github.com/NishanthM-876/AttendIQ"><img src="https://img.shields.io/badge/VIEW%20PROJECT-34445C?style=for-the-badge&logo=github&logoColor=white" alt="View AttendIQ project"/></a>
     </td>
-    <td width="33%" valign="top">
-      <sub>03 / WEB APPLICATION</sub>
+    <td valign="top">
+      An attendance calculator for tracking attendance against the 75% requirement.
+      <br/><sub><a href="https://github.com/NishanthM-876/AttendIQ">Explore repository ↗</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="28%" valign="top">
+      <sub>03 · WEB APPLICATION</sub>
       <h3>Northstar</h3>
-      <p>A university library-management prototype with student and librarian workflows.</p>
-      <a href="https://github.com/NishanthM-876/pres_library"><img src="https://img.shields.io/badge/VIEW%20PROJECT-34445C?style=for-the-badge&logo=github&logoColor=white" alt="View Northstar project"/></a>
+    </td>
+    <td valign="top">
+      A university library-management prototype with student and librarian workflows.
+      <br/><sub><a href="https://github.com/NishanthM-876/pres_library">Explore repository ↗</a></sub>
     </td>
   </tr>
 </table>
 
 ## ◈ TECHNICAL TOOLKIT
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=python,opencv,mysql,html,css,js,git,github,arduino&theme=dark" alt="Python, OpenCV, MySQL, HTML, CSS, JavaScript, Git, GitHub and Arduino"/>
-  <br/><br/>
-  <img src="https://img.shields.io/badge/NumPy-Data%20Computing-3b4b63?style=flat-square&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-Data%20Analysis-3b4b63?style=flat-square&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Embedded%20C-Fundamentals-3b4b63?style=flat-square"/>
-</div>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>01 · PROGRAMMING & DATA</strong><br/>
+      <sub>Python · SQL · MySQL · NumPy · Pandas</sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong>02 · COMPUTER VISION</strong><br/>
+      <sub>OpenCV · Image Processing · Live Image Processing</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>03 · WEB TECHNOLOGIES</strong><br/>
+      <sub>HTML · CSS · JavaScript</sub>
+    </td>
+    <td width="50%" valign="top">
+      <strong>04 · TOOLS & EMBEDDED</strong><br/>
+      <sub>Git · GitHub · Arduino · Embedded C</sub>
+    </td>
+  </tr>
+</table>
 <p align="center"><sub>Tools reflect my current hands-on experience and ongoing learning.</sub></p>
 
 ## ◈ LEADERSHIP
