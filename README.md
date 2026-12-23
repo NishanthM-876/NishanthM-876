@@ -4,13 +4,13 @@
   <p><strong>Computer Science Undergraduate</strong></p>
   <p>Optical Metrology&nbsp; · &nbsp;Computer Vision&nbsp; · &nbsp;Space Technology</p>
   <p>
-    <a href="https://www.linkedin.com/in/m-nishanth/">LinkedIn</a>
-    &nbsp; / &nbsp;
-    <a href="https://www.researchgate.net/profile/Nishanth-m-2">ResearchGate</a>
-    &nbsp; / &nbsp;
-    <a href="mailto:nishanthm078@gmail.com">Email</a>
-    &nbsp; / &nbsp;
-    <a href="https://github.com/NishanthM-876">GitHub</a>
+    <a href="https://www.linkedin.com/in/m-nishanth/"><img src="https://img.shields.io/badge/LinkedIn-Connect-2B2B2B?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    &nbsp;
+    <a href="https://www.researchgate.net/profile/Nishanth-m-2"><img src="https://img.shields.io/badge/ResearchGate-Profile-2B2B2B?style=for-the-badge&logo=researchgate&logoColor=white" alt="ResearchGate" /></a>
+    &nbsp;
+    <a href="mailto:nishanthm078@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-2B2B2B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+    &nbsp;
+    <a href="https://github.com/NishanthM-876"><img src="https://img.shields.io/badge/GitHub-Profile-2B2B2B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   </p>
 </div>
 
