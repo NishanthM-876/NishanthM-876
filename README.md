@@ -5,9 +5,6 @@
   <br/>
   <sub>RESEARCH INTERN, ISRO–LEOS &nbsp;·&nbsp; SPACE & SCIENTIFIC COMPUTING</sub>
   <br/>
-  <div align="right">
-    <img src="assets/black-hole-accent.svg" width="125" alt="Minimal black hole illustration with a muted copper and steel-blue accretion ring"/>
-  </div>
   <a href="https://www.linkedin.com/in/m-nishanth/"><img src="https://img.shields.io/badge/LINKEDIN-26364A?style=for-the-badge&logo=linkedin&logoColor=E8EEF5" alt="Connect on LinkedIn"/></a>&nbsp;
   <a href="https://www.researchgate.net/profile/Nishanth-m-2"><img src="https://img.shields.io/badge/RESEARCHGATE-26364A?style=for-the-badge&logo=researchgate&logoColor=E8EEF5" alt="ResearchGate profile"/></a>&nbsp;
   <a href="mailto:nishanthm078@gmail.com"><img src="https://img.shields.io/badge/EMAIL-26364A?style=for-the-badge&logo=gmail&logoColor=E8EEF5" alt="Send an email"/></a>&nbsp;
@@ -22,6 +19,8 @@
 ---
 
 ## ◈ PROFILE
+
+<img align="right" src="assets/black-hole-accent.svg" width="110" alt="Minimal black hole illustration with a muted copper and steel-blue accretion ring"/>
 
 I’m a Computer Science and Engineering undergraduate at **Presidency University, Bengaluru** (2024–2028). I’m interested in applying computation to real-world scientific and engineering problems — particularly where **optics, computer vision, measurement and space science** intersect.
 
