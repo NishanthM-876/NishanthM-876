@@ -1,16 +1,16 @@
 <div align="center">
   <img src="assets/research-banner.svg" width="100%" alt="Nishanth M. — Optical Metrology, Computer Vision and Space Technology" />
   <br/>
-  <a href="https://www.linkedin.com/in/m-nishanth/"><img src="https://img.shields.io/badge/LinkedIn-Connect-263b3a?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://www.researchgate.net/profile/Nishanth-m-2"><img src="https://img.shields.io/badge/ResearchGate-Profile-263b3a?style=for-the-badge&logo=researchgate&logoColor=white" alt="ResearchGate"/></a>
-  <a href="mailto:nishanthm078@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-263b3a?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://github.com/NishanthM-876"><img src="https://img.shields.io/badge/GitHub-Follow-263b3a?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://www.linkedin.com/in/m-nishanth/"><img src="https://img.shields.io/badge/LinkedIn-Connect-34445c?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.researchgate.net/profile/Nishanth-m-2"><img src="https://img.shields.io/badge/ResearchGate-Profile-34445c?style=for-the-badge&logo=researchgate&logoColor=white" alt="ResearchGate"/></a>
+  <a href="mailto:nishanthm078@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-34445c?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://github.com/NishanthM-876"><img src="https://img.shields.io/badge/GitHub-Follow-34445c?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=8FBCAF&center=true&vCenter=true&width=720&lines=Exploring+how+computing+meets+science.;Building+with+curiosity%2C+precision+and+purpose.;Optics+%7C+Vision+%7C+Space+Technology" alt="Animated introduction"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=B7C7DD&center=true&vCenter=true&width=720&lines=Exploring+how+computing+meets+science.;Building+with+curiosity%2C+precision+and+purpose.;Optics+%7C+Vision+%7C+Space+Technology" alt="Animated introduction"/>
 </div>
 
 ---
@@ -57,9 +57,9 @@ My experience includes research-oriented work in optical metrology at **ISRO–L
 <div align="center">
   <img src="https://skillicons.dev/icons?i=python,opencv,mysql,html,css,js,git,github,arduino&theme=dark" alt="Technical skills icons"/>
   <br/><br/>
-  <img src="https://img.shields.io/badge/NumPy-Data%20Computing-34495e?style=flat-square&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-Data%20Analysis-34495e?style=flat-square&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Embedded%20C-Fundamentals-34495e?style=flat-square"/>
+  <img src="https://img.shields.io/badge/NumPy-Data%20Computing-3b4b63?style=flat-square&logo=numpy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pandas-Data%20Analysis-3b4b63?style=flat-square&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Embedded%20C-Fundamentals-3b4b63?style=flat-square"/>
 </div>
 <sub>Tools and languages shown reflect current hands-on experience and ongoing learning.</sub>
 
@@ -97,14 +97,5 @@ Leading a student community focused on astronomy, space science and technology; 
 - Stronger Python and data-analysis foundations
 - Practical software prototypes and project documentation
 - Space technology and the environmental dimensions of space activity
-
----
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=NishanthM-876&show_icons=true&hide_border=true&bg_color=0d1117&title_color=9fc4b9&icon_color=d7a96b&text_color=c9d1d9&rank_icon=github" height="165" alt="GitHub profile statistics"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NishanthM-876&layout=compact&hide_border=true&bg_color=0d1117&title_color=9fc4b9&text_color=c9d1d9" height="165" alt="Most used languages"/>
-  <br/>
-  <img src="https://komarev.com/ghpvc/?username=NishanthM-876&style=flat-square&color=52796f&label=PROFILE+VIEWS" alt="Profile views"/>
-</div>
 
 <p align="center"><sub>CURIOUS BY NATURE · BUILDING WITH PURPOSE · LEARNING THROUGH EXPERIMENTATION</sub></p>
