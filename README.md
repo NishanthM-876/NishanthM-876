@@ -1,53 +1,54 @@
 <div align="center">
   <img src="assets/research-banner.svg" width="100%" alt="Nishanth M. — Research Intern at ISRO–LEOS, optical metrology, computer vision and space technology" />
-  <br/>
-
-  <strong>COMPUTER SCIENCE UNDERGRADUATE&nbsp; · &nbsp;RESEARCH INTERN, ISRO–LEOS&nbsp; · &nbsp;SPACE & SCIENTIFIC COMPUTING</strong>
   <br/><br/>
-
-  <a href="https://www.linkedin.com/in/m-nishanth/"><img src="https://img.shields.io/badge/LINKEDIN-34445c?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://www.researchgate.net/profile/Nishanth-m-2"><img src="https://img.shields.io/badge/RESEARCHGATE-34445c?style=for-the-badge&logo=researchgate&logoColor=white" alt="ResearchGate"/></a>
-  <a href="mailto:nishanthm078@gmail.com"><img src="https://img.shields.io/badge/EMAIL-34445c?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://github.com/NishanthM-876"><img src="https://img.shields.io/badge/GITHUB-34445c?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-  <a href="https://example.com/your-portfolio"><img src="https://img.shields.io/badge/PORTFOLIO-COMING%20SOON-8a6f55?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio — Coming Soon"/></a>
+  <strong>COMPUTER SCIENCE UNDERGRADUATE</strong>
+  <br/>
+  <sub>RESEARCH INTERN, ISRO–LEOS &nbsp;·&nbsp; SPACE & SCIENTIFIC COMPUTING</sub>
+  <br/><br/>
+  <a href="https://www.linkedin.com/in/m-nishanth/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://www.researchgate.net/profile/Nishanth-m-2">ResearchGate</a> &nbsp;·&nbsp;
+  <a href="mailto:nishanthm078@gmail.com">Email</a> &nbsp;·&nbsp;
+  <a href="https://github.com/NishanthM-876">GitHub</a> &nbsp;·&nbsp;
+  <a href="https://example.com/your-portfolio">Portfolio (coming soon)</a>
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=B7C7DD&center=true&vCenter=true&width=760&lines=Curious+about+how+computing+can+measure+the+physical+world.;Exploring+optics%2C+vision+and+space+science.;Learning+by+researching%2C+experimenting+and+building." alt="A short introduction"/>
+  <br/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3200&pause=900&color=C5D2E2&center=true&vCenter=true&width=820&lines=Computing+that+helps+measure+the+physical+world.;Exploring+the+intersection+of+optics%2C+vision+and+space.;Researching.+Experimenting.+Building." alt="Computing that helps measure the physical world"/>
 </div>
 
 ---
 
-## ◈ A little about me
+## ◈ PROFILE
 
-I’m a Computer Science and Engineering undergraduate at **Presidency University, Bengaluru** (2024–2028). I’m interested in using computation to investigate real-world scientific and engineering problems — especially where **optics, computer vision, measurement and space science** meet.
+I’m a Computer Science and Engineering undergraduate at **Presidency University, Bengaluru** (2024–2028). I’m interested in applying computation to real-world scientific and engineering problems — particularly where **optics, computer vision, measurement and space science** intersect.
 
-My recent research experience at **ISRO–LEOS** introduced me to optical metrology and non-contact measurement. Alongside research, I build practical prototypes, explore image-processing techniques and take part in student-led space-science initiatives.
+My research experience at **ISRO–LEOS** introduced me to optical metrology and non-contact measurement. Alongside research, I build practical prototypes, explore image-processing techniques and contribute to student-led space-science initiatives.
 
-> **What drives me:** turning curiosity into experiments, and experiments into useful tools.
+> *Turning curiosity into experiments — and experiments into useful tools.*
 
-## ◈ Research & experience
+## ◈ RESEARCH & EXPERIENCE
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <sub>01 / RESEARCH EXPERIENCE</sub>
-      <h3>🔬 ISRO — LEOS</h3>
+      <sub>01 &nbsp; / &nbsp; RESEARCH EXPERIENCE</sub>
+      <h3>ISRO — LEOS</h3>
       <strong>Research Intern (Project Trainee)</strong><br/>
       <em>Optics Department · June–August 2026</em>
       <p>Contributed to a <strong>Low-Cost Laser Triangulation-Based Optical Metrology System</strong>, exploring non-contact measurement and image-based object inspection.</p>
     </td>
     <td width="50%" valign="top">
-      <sub>02 / RESEARCH PRESENTATION</sub>
-      <h3>🌌 NSSS 2026</h3>
+      <sub>02 &nbsp; / &nbsp; RESEARCH PRESENTATION</sub>
+      <h3>23rd NSSS 2026</h3>
       <strong>Research Poster Presenter</strong><br/>
-      <em>23rd National Space Science Symposium</em>
-      <p>Presented research on <strong>space debris and atmospheric re-entry</strong>, focusing on its potential environmental and atmospheric implications.</p>
+      <em>National Space Science Symposium</em>
+      <p>Presented research on <strong>space debris and atmospheric re-entry</strong>, focusing on potential environmental and atmospheric implications.</p>
     </td>
   </tr>
 </table>
 
-## ◈ What I’m interested in
+## ◈ AREAS OF INTEREST
 
 <table>
   <tr>
@@ -66,7 +67,7 @@ My recent research experience at **ISRO–LEOS** introduced me to optical metrol
   </tr>
 </table>
 
-## ◈ Selected work
+## ◈ SELECTED WORK
 
 <table>
   <tr>
@@ -88,7 +89,7 @@ My recent research experience at **ISRO–LEOS** introduced me to optical metrol
   </tr>
 </table>
 
-## ◈ Technical toolkit
+## ◈ TECHNICAL TOOLKIT
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=python,opencv,mysql,html,css,js,git,github,arduino&theme=dark" alt="Python, OpenCV, MySQL, HTML, CSS, JavaScript, Git, GitHub and Arduino"/>
@@ -99,13 +100,13 @@ My recent research experience at **ISRO–LEOS** introduced me to optical metrol
 </div>
 <p align="center"><sub>Tools reflect my current hands-on experience and ongoing learning.</sub></p>
 
-## ◈ Beyond the screen
+## ◈ LEADERSHIP
 
 **President · Cosmic Crew** — Presidency University
 
 I help lead a student community centred on astronomy, space science and technology, bringing people together through events, technical activities and collaborative learning.
 
-## ◈ Currently exploring
+## ◈ CURRENTLY EXPLORING
 
 - Computer vision and image processing for scientific measurement
 - Stronger Python and data-analysis foundations
@@ -115,7 +116,7 @@ I help lead a student community centred on astronomy, space science and technolo
 ---
 
 <div align="center">
-  <sub>RESEARCH · EXPERIMENTATION · CURIOSITY</sub>
-  <br/>
+  <sub>RESEARCH &nbsp;·&nbsp; EXPERIMENTATION &nbsp;·&nbsp; CURIOSITY</sub>
+  <br/><br/>
   <strong>Always learning. Always looking closer.</strong>
 </div>
