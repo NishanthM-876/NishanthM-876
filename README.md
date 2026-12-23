@@ -1,101 +1,68 @@
 <div align="center">
-  <img src="assets/research-banner.svg" width="100%" alt="Nishanth M. — Optical Metrology, Computer Vision and Space Technology" />
+  <img src="assets/research-banner.svg" width="100%" alt="Nishanth M. — exploring space, optics and computing" />
   <br/>
-  <a href="https://www.linkedin.com/in/m-nishanth/"><img src="https://img.shields.io/badge/LinkedIn-Connect-34445c?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://www.researchgate.net/profile/Nishanth-m-2"><img src="https://img.shields.io/badge/ResearchGate-Profile-34445c?style=for-the-badge&logo=researchgate&logoColor=white" alt="ResearchGate"/></a>
-  <a href="mailto:nishanthm078@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-34445c?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://github.com/NishanthM-876"><img src="https://img.shields.io/badge/GitHub-Follow-34445c?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-</div>
 
-<br/>
-
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=B7C7DD&center=true&vCenter=true&width=720&lines=Exploring+how+computing+meets+science.;Building+with+curiosity%2C+precision+and+purpose.;Optics+%7C+Vision+%7C+Space+Technology" alt="Animated introduction"/>
+  [LinkedIn](https://www.linkedin.com/in/m-nishanth/) ·
+  [ResearchGate](https://www.researchgate.net/profile/Nishanth-m-2) ·
+  [Email](mailto:nishanthm078@gmail.com) ·
+  [GitHub](https://github.com/NishanthM-876)
 </div>
 
 ---
 
-## ◈ About
+## Hello, I'm Nishanth 👋
 
-I'm a Computer Science and Engineering undergraduate at **Presidency University, Bengaluru** (2024–2028), interested in applying computing to scientific and engineering problems.
+I'm a Computer Science and Engineering undergraduate at **Presidency University, Bengaluru** (2024–2028). I'm curious about the places where computing meets the physical world — from optical measurement and computer vision to space science.
 
-My experience includes research-oriented work in optical metrology at **ISRO–LEOS**, alongside hands-on exploration of computer vision, image processing and practical software prototypes. I enjoy learning through experimentation and building useful tools that connect technology with real-world research.
+I enjoy understanding how things work, experimenting with ideas, and turning what I learn into practical projects. This profile is a little collection of that journey.
 
-## ◈ Research & Experience
+## Research & experience
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3>🔬 ISRO — LEOS</h3>
-<strong>Project Trainee · Optics Department</strong><br/>
-<sub>JUNE – AUGUST 2026</sub>
-<p>Worked on a low-cost laser-triangulation-based optical metrology project, exploring non-contact measurement and object inspection.</p>
-</td>
-<td width="50%" valign="top">
-<h3>🌌 NSSS 2026</h3>
-<strong>Research Poster Presenter</strong><br/>
-<sub>23RD NATIONAL SPACE SCIENCE SYMPOSIUM</sub>
-<p>Presented <em>“Space Junk and Its Effects on Re-entry into the Earth”</em>, examining environmental implications of space-debris re-entry.</p>
-</td>
-</tr>
-</table>
+### ISRO — Laboratory for Electro-Optics Systems (LEOS)
+**Project Trainee · Optics Department** | June–August 2026
 
-## ◈ Focus Areas
+Worked on a **low-cost laser-triangulation-based optical metrology system**, exploring non-contact measurement, image processing and object inspection.
+
+### 23rd National Space Science Symposium (NSSS 2026)
+**Research Poster Presenter**
+
+Presented *“Space Junk and Its Effects on Re-entry into the Earth”*, exploring the environmental implications of space-debris atmospheric re-entry. Abstract published under ISBN **978-93-5782-448-4**.
+
+## What I like exploring
+
+- **Optics & measurement** — optical metrology, laser triangulation and scientific inspection.
+- **Vision & computing** — computer vision, image processing and data analysis.
+- **Space & environment** — space technology, atmospheric science and the environmental dimensions of space activity.
+
+## Selected projects
+
+### [TaskWeave](https://github.com/NishanthM-876/TaskWeave)
+A visual prototype for designing and exploring multi-agent workflows.
+
+### [AttendIQ](https://github.com/NishanthM-876/AttendIQ)
+A simple attendance calculator to help students track attendance against the 75% requirement.
+
+### [Northstar — Library Management](https://github.com/NishanthM-876/pres_library)
+A university library-management prototype with student and librarian workflows.
+
+## Tools I work with
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,mysql,html,css,js,git,github,arduino&theme=dark" alt="Python, MySQL, HTML, CSS, JavaScript, Git, GitHub and Arduino" />
+</p>
+
+**Also exploring:** OpenCV · NumPy · Pandas · Embedded C
+
+I’m continuing to strengthen my foundations and prefer to show what I’ve actually worked with rather than claim expertise I’m still building.
+
+## Beyond the screen
+
+**President, [Cosmic Crew](https://www.linkedin.com/in/m-nishanth/)** · Presidency University
+
+I help lead a student community interested in astronomy, space science and technology — bringing people together through events, activities and collaborative learning.
+
+---
 
 <div align="center">
-<table>
-<tr>
-<td align="center" width="33%"><h3>01 · COMPUTING</h3><sub>Computer Vision<br/>Image Processing<br/>Data Analysis</sub></td>
-<td align="center" width="33%"><h3>02 · INSTRUMENTATION</h3><sub>Optical Metrology<br/>Scientific Measurement<br/>Image-based Inspection</sub></td>
-<td align="center" width="33%"><h3>03 · SPACE</h3><sub>Space Technology<br/>Space Environment<br/>Atmospheric Research</sub></td>
-</tr>
-</table>
+  <sub>Curious about the universe. Interested in how things work. Always learning.</sub>
 </div>
-
-## ◈ Technical Toolkit
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=python,opencv,mysql,html,css,js,git,github,arduino&theme=dark" alt="Technical skills icons"/>
-  <br/><br/>
-  <img src="https://img.shields.io/badge/NumPy-Data%20Computing-3b4b63?style=flat-square&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-Data%20Analysis-3b4b63?style=flat-square&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Embedded%20C-Fundamentals-3b4b63?style=flat-square"/>
-</div>
-<sub>Tools and languages shown reflect current hands-on experience and ongoing learning.</sub>
-
-## ◈ Selected Work
-
-<table>
-<tr>
-<td width="33%" valign="top">
-<h3>⚙️ <a href="https://github.com/NishanthM-876/TaskWeave">TaskWeave</a></h3>
-<sub>WORKFLOW PROTOTYPE</sub>
-<p>A visual prototype for designing and exploring multi-agent workflows.</p>
-</td>
-<td width="33%" valign="top">
-<h3>◷ <a href="https://github.com/NishanthM-876/AttendIQ">AttendIQ</a></h3>
-<sub>STUDENT UTILITY</sub>
-<p>An attendance calculator to monitor attendance against the 75% requirement.</p>
-</td>
-<td width="33%" valign="top">
-<h3>▤ <a href="https://github.com/NishanthM-876/pres_library">Northstar</a></h3>
-<sub>LIBRARY MANAGEMENT</sub>
-<p>A university library management prototype with student and librarian workflows.</p>
-</td>
-</tr>
-</table>
-
-## ◈ Beyond the Code
-
-**President · Cosmic Crew** — Presidency University
-
-Leading a student community focused on astronomy, space science and technology; supporting technical activities, events and collaborative learning.
-
-## ◈ Currently Exploring
-
-- Computer vision and image processing for scientific measurement
-- Stronger Python and data-analysis foundations
-- Practical software prototypes and project documentation
-- Space technology and the environmental dimensions of space activity
-
-<p align="center"><sub>CURIOUS BY NATURE · BUILDING WITH PURPOSE · LEARNING THROUGH EXPERIMENTATION</sub></p>
