@@ -1,68 +1,174 @@
 <div align="center">
-  <img src="assets/research-banner.svg" width="100%" alt="Nishanth M. — exploring space, optics and computing" />
-  <br/>
 
-  [LinkedIn](https://www.linkedin.com/in/m-nishanth/) ·
-  [ResearchGate](https://www.researchgate.net/profile/Nishanth-m-2) ·
-  [Email](mailto:nishanthm078@gmail.com) ·
-  [GitHub](https://github.com/NishanthM-876)
+<img src="assets/research-banner.svg" width="100%" alt="Nishanth M — cosmic research and technology" />
+
+<br/>
+
+<a href="https://www.linkedin.com/in/m-nishanth/"><img src="https://img.shields.io/badge/LINKEDIN-171923?style=for-the-badge&logo=linkedin&logoColor=E7C58F" /></a>
+<a href="https://www.researchgate.net/profile/Nishanth-m-2"><img src="https://img.shields.io/badge/RESEARCHGATE-171923?style=for-the-badge&logo=researchgate&logoColor=E7C58F" /></a>
+<a href="mailto:nishanthm078@gmail.com"><img src="https://img.shields.io/badge/EMAIL-171923?style=for-the-badge&logo=gmail&logoColor=E7C58F" /></a>
+<a href="https://github.com/NishanthM-876"><img src="https://img.shields.io/badge/GITHUB-171923?style=for-the-badge&logo=github&logoColor=E7C58F" /></a>
+
+</div>
+
+<br/>
+
+<div align="center">
+
+# Hey, I'm Nishanth. <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="27">
+
+### CSE undergraduate · Research enthusiast · Space & technology explorer
+
+*I like exploring the intersection of computing, optics and the universe.*
+
 </div>
 
 ---
 
-## Hello, I'm Nishanth 👋
+<table>
+<tr>
+<td width="58%" valign="top">
 
-I'm a Computer Science and Engineering undergraduate at **Presidency University, Bengaluru** (2024–2028). I'm curious about the places where computing meets the physical world — from optical measurement and computer vision to space science.
+### ◈ A little about me
 
-I enjoy understanding how things work, experimenting with ideas, and turning what I learn into practical projects. This profile is a little collection of that journey.
+I'm pursuing **Computer Science and Engineering at Presidency University, Bengaluru** (2024–2028).
 
-## Research & experience
+My interests move between the physical and digital worlds: optical metrology, computer vision, image processing, space science and scientific computing.
 
-### ISRO — Laboratory for Electro-Optics Systems (LEOS)
-**Project Trainee · Optics Department** | June–August 2026
+I enjoy learning by building, asking questions and experimenting with ideas. This GitHub is where I document some of that journey — from research prototypes to small tools and explorations.
 
-Worked on a **low-cost laser-triangulation-based optical metrology system**, exploring non-contact measurement, image processing and object inspection.
+</td>
+<td width="42%" valign="top">
 
-### 23rd National Space Science Symposium (NSSS 2026)
+### ◈ Current coordinates
+
+- **Research:** Optical metrology
+- **Experience:** ISRO — LEOS
+- **Presented at:** NSSS 2026
+- **Community:** President, Cosmic Crew
+- **Based in:** Bengaluru, India
+
+<br/>
+
+<img src="https://img.shields.io/badge/STATUS-ALWAYS%20EXPLORING-C49A62?style=flat-square&labelColor=171923" />
+
+</td>
+</tr>
+</table>
+
+## ✦ Research transmissions
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<img src="https://img.shields.io/badge/01-ISRO%20LEOS-C49A62?style=flat-square&labelColor=171923" />
+
+### Laboratory for Electro-Optics Systems
+
+**Project Trainee · Optics Department**  
+*June – August 2026*
+
+Worked on a **Low-Cost Laser Triangulation-Based Optical Metrology System**, exploring non-contact measurement, image processing and object inspection.
+
+</td>
+<td width="50%" valign="top">
+
+<img src="https://img.shields.io/badge/02-NSSS%202026-C49A62?style=flat-square&labelColor=171923" />
+
+### 23rd National Space Science Symposium
+
 **Research Poster Presenter**
 
-Presented *“Space Junk and Its Effects on Re-entry into the Earth”*, exploring the environmental implications of space-debris atmospheric re-entry. Abstract published under ISBN **978-93-5782-448-4**.
+Presented *“Space Junk and Its Effects on Re-entry into the Earth”* on the environmental implications of space-debris atmospheric re-entry.
 
-## What I like exploring
+<sub>Abstract ISBN: 978-93-5782-448-4</sub>
 
-- **Optics & measurement** — optical metrology, laser triangulation and scientific inspection.
-- **Vision & computing** — computer vision, image processing and data analysis.
-- **Space & environment** — space technology, atmospheric science and the environmental dimensions of space activity.
+</td>
+</tr>
+</table>
 
-## Selected projects
+## ✦ Projects in orbit
 
-### [TaskWeave](https://github.com/NishanthM-876/TaskWeave)
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### <a href="https://github.com/NishanthM-876/TaskWeave">TaskWeave ↗</a>
+
 A visual prototype for designing and exploring multi-agent workflows.
 
-### [AttendIQ](https://github.com/NishanthM-876/AttendIQ)
-A simple attendance calculator to help students track attendance against the 75% requirement.
+<img src="https://img.shields.io/badge/WORKFLOW-PROTOTYPE-242938?style=flat-square" />
 
-### [Northstar — Library Management](https://github.com/NishanthM-876/pres_library)
+</td>
+<td width="33%" valign="top">
+
+### <a href="https://github.com/NishanthM-876/AttendIQ">AttendIQ ↗</a>
+
+An attendance calculator that helps students track attendance against the 75% requirement.
+
+<img src="https://img.shields.io/badge/UTILITY-STUDENT%20TOOL-242938?style=flat-square" />
+
+</td>
+<td width="33%" valign="top">
+
+### <a href="https://github.com/NishanthM-876/pres_library">Northstar ↗</a>
+
 A university library-management prototype with student and librarian workflows.
 
-## Tools I work with
+<img src="https://img.shields.io/badge/WEB-PROTOTYPE-242938?style=flat-square" />
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,mysql,html,css,js,git,github,arduino&theme=dark" alt="Python, MySQL, HTML, CSS, JavaScript, Git, GitHub and Arduino" />
-</p>
+</td>
+</tr>
+</table>
 
-**Also exploring:** OpenCV · NumPy · Pandas · Embedded C
+## ✦ Areas I explore
 
-I’m continuing to strengthen my foundations and prefer to show what I’ve actually worked with rather than claim expertise I’m still building.
+<div align="center">
 
-## Beyond the screen
+<img src="https://img.shields.io/badge/OPTICAL%20METROLOGY-C49A62?style=for-the-badge&labelColor=171923" />
+<img src="https://img.shields.io/badge/COMPUTER%20VISION-C49A62?style=for-the-badge&labelColor=171923" />
+<img src="https://img.shields.io/badge/SPACE%20SCIENCE-C49A62?style=for-the-badge&labelColor=171923" />
+<img src="https://img.shields.io/badge/IMAGE%20PROCESSING-C49A62?style=for-the-badge&labelColor=171923" />
+<img src="https://img.shields.io/badge/SCIENTIFIC%20COMPUTING-C49A62?style=for-the-badge&labelColor=171923" />
 
-**President, [Cosmic Crew](https://www.linkedin.com/in/m-nishanth/)** · Presidency University
+</div>
+
+## ✦ My toolkit
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,opencv,mysql,html,css,js,git,github,arduino&theme=dark" alt="Python, OpenCV, MySQL, HTML, CSS, JavaScript, Git, GitHub and Arduino" />
+
+<br/><br/>
+
+<sub>Also exploring: NumPy · Pandas · Embedded C</sub>
+
+</div>
+
+## ✦ Beyond the terminal
+
+<table>
+<tr>
+<td width="22%" align="center">
+
+<img src="https://img.shields.io/badge/COSMIC-CREW-C49A62?style=for-the-badge&labelColor=171923" />
+
+</td>
+<td valign="middle">
+
+**President · Cosmic Crew, Presidency University**
 
 I help lead a student community interested in astronomy, space science and technology — bringing people together through events, activities and collaborative learning.
 
----
+</td>
+</tr>
+</table>
 
 <div align="center">
-  <sub>Curious about the universe. Interested in how things work. Always learning.</sub>
+
+### *Somewhere between a curious question and a working prototype.*
+
+**Thanks for stopping by. Keep looking up.** ✦
+
 </div>
