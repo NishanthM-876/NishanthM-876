@@ -4,22 +4,23 @@
   <a href="https://nishanth-m-portfolio.lovable.app">
     <img src="https://img.shields.io/badge/Portfolio-Explore%20my%20work-8FCFC2?style=for-the-badge&labelColor=111820" alt="Portfolio — Explore my work"/>
   </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/m-nishanth/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-53636E?style=for-the-badge&labelColor=111820&logo=linkedin&logoColor=white" alt="LinkedIn — Connect"/>
-  </a>
-  &nbsp;
-  <a href="https://www.researchgate.net/profile/Nishanth-m-2">
-    <img src="https://img.shields.io/badge/ResearchGate-Research-53636E?style=for-the-badge&labelColor=111820&logo=researchgate&logoColor=white" alt="ResearchGate — Research"/>
-  </a>
-  &nbsp;
-  <a href="mailto:nishanthm078@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-53636E?style=for-the-badge&labelColor=111820&logo=gmail&logoColor=white" alt="Email — Contact"/>
-  </a>
-  &nbsp;
-  <a href="https://github.com/NishanthM-876">
-    <img src="https://img.shields.io/badge/GitHub-Repositories-53636E?style=for-the-badge&labelColor=111820&logo=github&logoColor=white" alt="GitHub — Repositories"/>
-  </a>
+  <br/><br/>
+  <table>
+    <tr>
+      <td align="center">
+        <a href="https://www.linkedin.com/in/m-nishanth/"><img src="https://img.shields.io/badge/LinkedIn-Connect-53636E?style=for-the-badge&labelColor=111820&logo=linkedin&logoColor=white" alt="LinkedIn — Connect"/></a>
+      </td>
+      <td align="center">
+        <a href="https://www.researchgate.net/profile/Nishanth-m-2"><img src="https://img.shields.io/badge/ResearchGate-Research-53636E?style=for-the-badge&labelColor=111820&logo=researchgate&logoColor=white" alt="ResearchGate — Research"/></a>
+      </td>
+      <td align="center">
+        <a href="mailto:nishanthm078@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-53636E?style=for-the-badge&labelColor=111820&logo=gmail&logoColor=white" alt="Email — Contact"/></a>
+      </td>
+      <td align="center">
+        <a href="https://github.com/NishanthM-876"><img src="https://img.shields.io/badge/GitHub-Profile-53636E?style=for-the-badge&labelColor=111820&logo=github&logoColor=white" alt="GitHub — Profile"/></a>
+      </td>
+    </tr>
+  </table>
 </div>
 
 <br/>
