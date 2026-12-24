@@ -18,6 +18,8 @@
 
 I’m a Computer Science and Engineering undergraduate at **Presidency University, Bengaluru** (2024–2028), interested in applying computation to scientific and engineering problems.
 
+**Academic record:** B.Tech CSE · **CGPA: 8.20/10**
+
 My current interests sit around **optical metrology, computer vision and space science**. At **ISRO–LEOS**, I worked with a project team on a laser-triangulation-based optical metrology system, gaining exposure to non-contact measurement and image-based inspection. I also explore independent software prototypes and student-led space-science activities.
 
 <br clear="right"/>
