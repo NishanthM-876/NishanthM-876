@@ -1,6 +1,10 @@
 <div align="center">
   <img src="assets/research-banner.svg" width="100%" alt="Nishanth M. — optical metrology, computer vision and space technology" />
   <br/><br/>
+  <a href="https://nishanth-m-portfolio.lovable.app">
+    <img src="https://img.shields.io/badge/PORTFOLIO-Explore%20my%20work-8FCFC2?style=for-the-badge&labelColor=111820" alt="Portfolio — Explore my work" />
+  </a>
+  <br/><br/>
   <a href="https://www.linkedin.com/in/m-nishanth/">LinkedIn</a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://www.researchgate.net/profile/Nishanth-m-2">ResearchGate</a>
