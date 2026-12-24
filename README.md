@@ -5,13 +5,21 @@
     <img src="https://img.shields.io/badge/PORTFOLIO-Explore%20my%20work-8FCFC2?style=for-the-badge&labelColor=111820" alt="Portfolio — Explore my work" />
   </a>
   <br/><br/>
-  <a href="https://www.linkedin.com/in/m-nishanth/">LinkedIn</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://www.researchgate.net/profile/Nishanth-m-2">ResearchGate</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="mailto:nishanthm078@gmail.com">Email</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://github.com/NishanthM-876">GitHub</a>
+  <a href="https://www.linkedin.com/in/m-nishanth/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-34495E?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  &nbsp;
+  <a href="https://www.researchgate.net/profile/Nishanth-m-2">
+    <img src="https://img.shields.io/badge/ResearchGate-Research-465563?style=flat&logo=researchgate&logoColor=white" alt="ResearchGate"/>
+  </a>
+  &nbsp;
+  <a href="mailto:nishanthm078@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-59636E?style=flat&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  &nbsp;
+  <a href="https://github.com/NishanthM-876">
+    <img src="https://img.shields.io/badge/GitHub-Repositories-303841?style=flat&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
 </div>
 
 <br/>
