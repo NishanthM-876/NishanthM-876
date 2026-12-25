@@ -1,7 +1,7 @@
 <div align="center">
   <img src="assets/research-banner.svg" width="100%" alt="Nishanth M. — optical metrology, computer vision and space technology" />
   <br/><br/>
-  <a href="https://nishanth-m-portfolio-nishanthm-876s-projects.vercel.app">
+  <a href="https://nishanth-m-portfolio.vercel.app">
     <img src="https://img.shields.io/badge/Portfolio-Explore%20my%20work-8FCFC2?style=for-the-badge&labelColor=111820" alt="Portfolio — Explore my work"/>
   </a>
   <br/><br/>
