@@ -81,6 +81,14 @@ My current interests sit around **optical metrology, computer vision and space s
   </tr>
 </table>
 
+
+### Event horizon
+
+<div align="center">
+  <img src="assets/event-horizon.svg" width="100%" alt="Black hole with a luminous accretion disk — a space-inspired visual motif" />
+</div>
+
+
 ### Selected work
 
 <table>
